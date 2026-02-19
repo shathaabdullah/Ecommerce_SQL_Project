@@ -8,8 +8,7 @@ CREATE TABLE `customers` (
   `city` varchar(50) COLLATE utf8mb4_unicode_ci DEFAULT NULL,
   `signup_date` date DEFAULT NULL,
   PRIMARY KEY (`customer_id`)
- ENGINE=MyISAM AUTO_INCREMENT=4 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci
-  );
+) ENGINE=MyISAM AUTO_INCREMENT=4 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 INSERT INTO customers (name, email, city, signup_date)  
   VALUES('Ahmed Ali', 'ahmed@gmail.com', 'Riyadh', '2026-01-01'), ('Sara Saleh', 'sara@gmail.com', 'Jeddah', '2026-01-05'),
